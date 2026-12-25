@@ -138,6 +138,14 @@ h3 {
   text-transform: uppercase;
 }
 
+/* Unterseiten: Name und Knopf oben nicht auf zwei Zeilen umbrechen */
+.kopfleiste__name { white-space: nowrap; }
+.kopfleiste > .knopf { padding: 0 1rem; white-space: nowrap; }
+@media (max-width: 359px) {
+  .kopfleiste__name { font-size: 1.2rem; }
+  .kopfleiste > .knopf { padding: 0 0.7rem; font-size: 0.875rem; }
+}
+
 /* Menüknopf (☰) für das Handy: drei Striche aus einem Element + ::before/::after */
 .kopfleiste__menueknopf {
   display: grid;
