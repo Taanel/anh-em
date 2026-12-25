@@ -228,6 +228,16 @@
   }
 }
 
+/* Sehr schmale Handys (320 px): weniger Abstand, sonst ragt "Öffnungszeiten" aus dem Bild */
+@media (max-width: 359px) {
+  .fuss__inhalt {
+    column-gap: 1rem;
+  }
+  .fuss__inhalt .fuss__titel {
+    letter-spacing: 0;
+  }
+}
+
 .fuss__marke {
   grid-column: 1 / -1;
 }
